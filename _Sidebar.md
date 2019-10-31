@@ -1,3 +1,4 @@
+![Buscaminas](https://steemitimages.com/p/qjrE4yyfw5pQYiuVvgYiUBP16WHGGN7UNn1BCdGe5aNuAYTY9R3FyTt6Y1DNTd6x3XRftZfXHXgBRmeqp8jUC6996RYYRw7J5vpGYBJfQ6b6LfAHMQPqLhQS?format=match&mode=fit&width=640)
 * [Manual de usuario](https://github.com/sgarciah01/Buscaminas-Base-1920-GitHub/wiki/Manual-de-usuario)
 * [Manual de instalación](https://github.com/sgarciah01/Buscaminas-Base-1920-GitHub/wiki/Manual-de-instalaci%C3%B3n)
 * [Mejoras propuestas](https://github.com/sgarciah01/Buscaminas-Base-1920-GitHub/wiki/Mejoras-propuestas)
