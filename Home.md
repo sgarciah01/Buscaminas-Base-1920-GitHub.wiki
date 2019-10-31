@@ -3,6 +3,8 @@
 
 **Curso:** 2019/20
 
+Bienvenidos a la página Wiki del juego Buscaminas. Los contenidos de esta guía son:
+
 ![Buscaminas Sergio](https://raw.githubusercontent.com/sgarciah01/Buscaminas-Base-1920-GitHub/master/jars/capturas/imagen_buscaminas.JPG)
 
 ## Contenidos de la Wiki del Buscaminas:
