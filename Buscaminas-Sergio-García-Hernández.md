@@ -1,5 +1,6 @@
 # Buscaminas de Sergio García Hernández
 **Fecha:** 31/octubre/2019
+
 **Curso:** 2019/20
 
 // Aquí va una imagen del buscaminas
