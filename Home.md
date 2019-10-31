@@ -3,7 +3,7 @@
 
 **Curso:** 2019/20
 
-![Buscaminas Sergio](https://drive.google.com/file/d/1zTK7sooTKwV_rj-TXXIN2fMArgxTK7OW/view?usp=sharing)
+![Buscaminas Sergio](https://raw.githubusercontent.com/sgarciah01/Buscaminas-Base-1920-GitHub/master/jars/capturas/imagen_buscaminas.JPG)
 
 ## Contenidos de la Wiki del Buscaminas:
 * [Manual de usuario](https://github.com/sgarciah01/Buscaminas-Base-1920-GitHub/wiki/Manual-de-usuario)
