@@ -14,6 +14,7 @@ Las imágenes que se han añadido al juego son:
 Sonidos que se han añadido:
 * Abuelo Simpson gritando "¡¡AH!! ¡¡LA MUERTE!!" cuando pisas una mina.
 * Sr. Burns diciendo "Excelente..." cuando ganas la partida.
+
 Los sonidos se ejecutarán en un nuevo hilo de ejecución para no ralentizar la ejecución del juego.
 
 ## Funcionalidad para localizar minas
